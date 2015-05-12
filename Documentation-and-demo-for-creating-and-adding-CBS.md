@@ -15,6 +15,16 @@
 
 
 ## Admin Panel 
+
+***
+
+**username**: *dev*
+
+**password**: *1234*
+
+***
+
+
 The easiest way to integrate new CBS for a developer is through the administration panel.
 Currently it is shared amongst all developers,but it will be customised per user login.
 [Admin Panel for handling CBS](https://demo2.openi-ict.eu/apiadmin/)
