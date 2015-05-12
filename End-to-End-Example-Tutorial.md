@@ -35,3 +35,4 @@ First one visits the socialapp tab, chooses to create a new application and then
 
  Here is the [Swagger Testing Interface for API Platform](https://demo2.openi-ict.eu/api-docs/?api_framework=true#!/) which can be used to actually interact with the various CBS and the cloudlet in unified calls.
 All Object calls have an Authorization field as shown in the screenshot.
+![Swagger Interface for Interacting with an Object](http://s13.postimg.org/74gs7eg0n/Screen_Shot_2015_05_12_at_3_03_16_PM.png)
