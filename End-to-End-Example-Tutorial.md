@@ -46,8 +46,10 @@ You can generate on of the Authorization tokens from the corresponding [Swagger 
 ### Retrieving all statuses from Twitter
 ***
 
+**Setting up the Request on the Swagger Interface**
 ![Setting up the Request on the Swagger Interface](http://s10.postimg.org/sg40nlreh/Screen_Shot_2015_05_12_at_3_32_44_PM.png)
 
+**The Response of the Request as shown on Swagger**
 ![The Response of the Request as shown on Swagger](http://s16.postimg.org/8fxrp0ylh/Screen_Shot_2015_05_12_at_3_33_13_PM.png)
 
 **The Actual Response**
