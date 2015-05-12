@@ -54,5 +54,182 @@ You can generate on of the Authorization tokens from the corresponding [Swagger 
 
 **The Actual Response**
 
-`{"cbs": [{"meta": {"limit": null, "next": null, "offset": 0, "previous": null, "total_count": 20}, "objects": [{"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 598072812029530112, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "RT @DalaiLama: Kindness and compassion give rise to self-confidence, which in turn empowers us to be honest, truthful and transparent.", "time": {"created_time": "Tue May 12 10:30:44 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 598053823110742016, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "Learn #Programming by making #Games - http://t.co/SB5rPNA0vS #IoT #Arduino", "time": {"created_time": "Tue May 12 09:15:17 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 598027385301110784, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "Learn About the #InternetofThings with This Interactive Visualization - http://t.co/9X3kaI4iHm #IoT", "time": {"created_time": "Tue May 12 07:30:14 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 597819786941173761, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "One more reason to fall in love with #Python! -&gt; Rendering IPython notebooks on @github - http://t.co/ETa0rZYvvw", "time": {"created_time": "Mon May 11 17:45:18 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 597730170410262528, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "RT @BelaBartha: RIP productivity: http://t.co/ZKdSdBqnW1", "time": {"created_time": "Mon May 11 11:49:12 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 597717858458570752, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "Should I pay a visit on the 6th Annual #InternetofThings European Summit? - http://t.co/ktNmxqYgiK #IoT", "time": {"created_time": "Mon May 11 11:00:17 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 597672509182504960, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "Back to work after a nice week in #Barcelona, full of #API discussions thanks to @apidaysMedit. Real life #HappensNow", "time": {"created_time": "Mon May 11 08:00:05 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 597345365998891008, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "RT @juanantoniobm: @planetpython \nEight out of the top 10 universities now use Python to introduce programming.\nhttp://t.co/Vxzru3cXKx\n@mpe…", "time": {"created_time": "Sun May 10 10:20:08 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 597334668069969922, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "RT @JuleenRZierath: \"In Order to Think Out of the Box, You Need to Have a Box in the First Place\" Thomas C. Südhof @StanfordMed http://t.co…", "time": {"created_time": "Sun May 10 09:37:37 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 596402151259295745, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "RT @orliesaurus: @mpetyx @apidaysMedit @Giorgosps avte gie mou! lets make it happen :D", "time": {"created_time": "Thu May 07 19:52:08 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 596393479284076546, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "@apidaysMedit  it's a promise!! @Giorgosps will make it happen! #APIdaysBCN", "time": {"created_time": "Thu May 07 19:17:40 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 596393078228914177, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "RT @apidaysMedit: @mpetyx :__) next station, APIdays Mikonos?", "time": {"created_time": "Thu May 07 19:16:04 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 596388387705253888, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "RT @openi_ict: So nice to have a relaxing beer with all the #API artisans after a couple of crazy #API days!  Say hi to @romdim and @mpetyx…", "time": {"created_time": "Thu May 07 18:57:26 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 596363541415866368, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "This is a really shaky photo...... I wish I could have taken a better one, but we were all so excited! #APIdaysBCN  https://t.co/o83giKsnrX", "time": {"created_time": "Thu May 07 17:18:42 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 596347764000305155, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "Many thanx to the @apidaysMedit team for a wonderful couple of days! #APIdaysBCN http://t.co/ZXKpFETWLX", "time": {"created_time": "Thu May 07 16:16:01 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 596343174366425088, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "RT @openi_ict: #APIdaysBCN exciting ending talk by @mgboydcom from @programmableweb right before the drinks http://t.co/8p7vBQG1ej", "time": {"created_time": "Thu May 07 15:57:46 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 596338450414075905, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "RT @jkriggins: Developer evangelism is behind most successful #APIs in a #smartcity @mgboydcom #APIdaysBCN http://t.co/9GaCr1KXGt", "time": {"created_time": "Thu May 07 15:39:00 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 596313288952172545, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "Nice article! Here is also the presentation: http://t.co/KtyEDdGUWw #APIdaysBCN  https://t.co/iJU95EOPnU", "time": {"created_time": "Thu May 07 13:59:01 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 596300370554593280, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "After a nice lunch, getting relaxed before the '#API for data' track. #APIdaysBCN", "time": {"created_time": "Thu May 07 13:07:41 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}, {"from": {"id": 95257276, "name": "Michael Petychakis", "object_type": "user", "resource_uri": "http://t.co/LznjMxoO7e"}, "id": 596289399727460352, "object_type": "status", "resource_uri": "", "service": "twitter", "text": "RT @louisdorard: Very interesting #APIs, #machinelearning and #NLP talks at #APIdaysBCN. Thanks @apidaysMedit for putting this track togeth…", "time": {"created_time": "Thu May 07 12:24:06 +0000 2015", "deleted_time": "", "edited_time": ""}, "title": ""}]}], "cloudlet": {"meta": {"limit": 20, "next": null, "offset": 0, "previous": null, "total_count": 0}, "objects": []}}
+`
+{
+    "cbs": [
+        {
+            "meta": {
+                "limit": null,
+                "next": null,
+                "offset": 0,
+                "previous": null,
+                "total_count": 20
+            },
+            "objects": [
+                {
+                    "from": {
+                        "id": 95257276,
+                        "name": "Michael Petychakis",
+                        "object_type": "user",
+                        "resource_uri": "http://t.co/LznjMxoO7e"
+                    },
+                    "id": 597717858458570800,
+                    "object_type": "status",
+                    "resource_uri": "",
+                    "service": "twitter",
+                    "text": "Should I pay a visit on the 6th Annual #InternetofThings European Summit? - http://t.co/ktNmxqYgiK #IoT",
+                    "time": {
+                        "created_time": "Mon May 11 11:00:17 +0000 2015",
+                        "deleted_time": "",
+                        "edited_time": ""
+                    },
+                    "title": ""
+                },
+                {
+                    "from": {
+                        "id": 95257276,
+                        "name": "Michael Petychakis",
+                        "object_type": "user",
+                        "resource_uri": "http://t.co/LznjMxoO7e"
+                    },
+                    "id": 597672509182505000,
+                    "object_type": "status",
+                    "resource_uri": "",
+                    "service": "twitter",
+                    "text": "Back to work after a nice week in #Barcelona, full of #API discussions thanks to @apidaysMedit. Real life #HappensNow",
+                    "time": {
+                        "created_time": "Mon May 11 08:00:05 +0000 2015",
+                        "deleted_time": "",
+                        "edited_time": ""
+                    },
+                    "title": ""
+                },
+                {
+                    "from": {
+                        "id": 95257276,
+                        "name": "Michael Petychakis",
+                        "object_type": "user",
+                        "resource_uri": "http://t.co/LznjMxoO7e"
+                    },
+                    "id": 597345365998891000,
+                    "object_type": "status",
+                    "resource_uri": "",
+                    "service": "twitter",
+                    "text": "RT @juanantoniobm: @planetpython \nEight out of the top 10 universities now use Python to introduce programming.\nhttp://t.co/Vxzru3cXKx\n@mpe…",
+                    "time": {
+                        "created_time": "Sun May 10 10:20:08 +0000 2015",
+                        "deleted_time": "",
+                        "edited_time": ""
+                    },
+                    "title": ""
+                },
+                {
+                    "from": {
+                        "id": 95257276,
+                        "name": "Michael Petychakis",
+                        "object_type": "user",
+                        "resource_uri": "http://t.co/LznjMxoO7e"
+                    },
+                    "id": 597334668069969900,
+                    "object_type": "status",
+                    "resource_uri": "",
+                    "service": "twitter",
+                    "text": "RT @JuleenRZierath: \"In Order to Think Out of the Box, You Need to Have a Box in the First Place\" Thomas C. Südhof @StanfordMed http://t.co…",
+                    "time": {
+                        "created_time": "Sun May 10 09:37:37 +0000 2015",
+                        "deleted_time": "",
+                        "edited_time": ""
+                    },
+                    "title": ""
+                },
+                {
+                    "from": {
+                        "id": 95257276,
+                        "name": "Michael Petychakis",
+                        "object_type": "user",
+                        "resource_uri": "http://t.co/LznjMxoO7e"
+                    },
+                    "id": 596402151259295700,
+                    "object_type": "status",
+                    "resource_uri": "",
+                    "service": "twitter",
+                    "text": "RT @orliesaurus: @mpetyx @apidaysMedit @Giorgosps avte gie mou! lets make it happen :D",
+                    "time": {
+                        "created_time": "Thu May 07 19:52:08 +0000 2015",
+                        "deleted_time": "",
+                        "edited_time": ""
+                    },
+                    "title": ""
+                },
+                {
+                    "from": {
+                        "id": 95257276,
+                        "name": "Michael Petychakis",
+                        "object_type": "user",
+                        "resource_uri": "http://t.co/LznjMxoO7e"
+                    },
+                    "id": 596393479284076500,
+                    "object_type": "status",
+                    "resource_uri": "",
+                    "service": "twitter",
+                    "text": "@apidaysMedit  it's a promise!! @Giorgosps will make it happen! #APIdaysBCN",
+                    "time": {
+                        "created_time": "Thu May 07 19:17:40 +0000 2015",
+                        "deleted_time": "",
+                        "edited_time": ""
+                    },
+                    "title": ""
+                },
+                {
+                    "from": {
+                        "id": 95257276,
+                        "name": "Michael Petychakis",
+                        "object_type": "user",
+                        "resource_uri": "http://t.co/LznjMxoO7e"
+                    },
+                    "id": 596393078228914200,
+                    "object_type": "status",
+                    "resource_uri": "",
+                    "service": "twitter",
+                    "text": "RT @apidaysMedit: @mpetyx :__) next station, APIdays Mikonos?",
+                    "time": {
+                        "created_time": "Thu May 07 19:16:04 +0000 2015",
+                        "deleted_time": "",
+                        "edited_time": ""
+                    },
+                    "title": ""
+                },
+                {
+                    "from": {
+                        "id": 95257276,
+                        "name": "Michael Petychakis",
+                        "object_type": "user",
+                        "resource_uri": "http://t.co/LznjMxoO7e"
+                    },
+                    "id": 596388387705253900,
+                    "object_type": "status",
+                    "resource_uri": "",
+                    "service": "twitter",
+                    "text": "RT @openi_ict: So nice to have a relaxing beer with all the #API artisans after a couple of crazy #API days!  Say hi to @romdim and @mpetyx…",
+                    "time": {
+                        "created_time": "Thu May 07 18:57:26 +0000 2015",
+                        "deleted_time": "",
+                        "edited_time": ""
+                    },
+                    "title": ""
+                }
+            ]
+        }
+    ],
+    "cloudlet": {
+        "meta": {
+            "limit": 20,
+            "next": null,
+            "offset": 0,
+            "previous": null,
+            "total_count": 0
+        },
+        "objects": []
+    }
+}
 `
