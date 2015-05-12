@@ -235,8 +235,11 @@ You can generate on of the Authorization tokens from the corresponding [Swagger 
 `
 
 **Post A new Status on Cloudlet and Twitter**
-`curl -X POST -H "Content-Type: application/json" -H "Authorization: eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJqdGkiOiJtcGV0eXhfNmUxMDM0YzctYTc3Ni00NjQ3LTg3YzctOGViNWQ0NTY3YzU2IiwiaXNzIjoiaHR0cHM6Ly9kZW1vMi5vcGVuaS1pY3QuZXUvYXV0aC90b2tlbiIsInN1YiI6Im1wZXR5eCIsImV4cCI6MTQzMTQ3NDAyOCwiaWF0IjoxNDMxNDMwODI4LCJub25jZSI6IjExZjRkZmE0LWE4MzgtNDBiOS05NGM2LWUxZGM3ODNmOWJhOCIsInVzZXJfaWQiOiJtcGV0eXgiLCJjbG91ZGxldCI6ImNfMGMzZWY5ZTk5YjUzNzY5Y2EwMjZlMTFjYTIyMWQ5ZDgiLCJzY29wZSI6Im9wZW5pIiwib3BlbmktdG9rZW4tdHlwZSI6InNlc3Npb24iLCJyZXNwb25zZV90eXBlIjoiaWRfdG9rZW4ifQ.f2jqrBB5BdMPgUigWgmXQSvgg7bqr80qrlmOlNvIGIgswJulsSheR_CX8YYon2oqPA4nzuy8B7yZ6OSYNdroug" -H "Cache-Control: no-cache" -H "Postman-Token: c9457ed0-94bf-46f5-a432-4d01899a515b" -d '{
+
+`
+curl -X POST -H "Content-Type: application/json" -H "Authorization: eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJqdGkiOiJtcGV0eXhfNmUxMDM0YzctYTc3Ni00NjQ3LTg3YzctOGViNWQ0NTY3YzU2IiwiaXNzIjoiaHR0cHM6Ly9kZW1vMi5vcGVuaS1pY3QuZXUvYXV0aC90b2tlbiIsInN1YiI6Im1wZXR5eCIsImV4cCI6MTQzMTQ3NDAyOCwiaWF0IjoxNDMxNDMwODI4LCJub25jZSI6IjExZjRkZmE0LWE4MzgtNDBiOS05NGM2LWUxZGM3ODNmOWJhOCIsInVzZXJfaWQiOiJtcGV0eXgiLCJjbG91ZGxldCI6ImNfMGMzZWY5ZTk5YjUzNzY5Y2EwMjZlMTFjYTIyMWQ5ZDgiLCJzY29wZSI6Im9wZW5pIiwib3BlbmktdG9rZW4tdHlwZSI6InNlc3Npb24iLCJyZXNwb25zZV90eXBlIjoiaWRfdG9rZW4ifQ.f2jqrBB5BdMPgUigWgmXQSvgg7bqr80qrlmOlNvIGIgswJulsSheR_CX8YYon2oqPA4nzuy8B7yZ6OSYNdroug" -H "Cache-Control: no-cache" -H "Postman-Token: c9457ed0-94bf-46f5-a432-4d01899a515b" -d '{
   "text": "my dummy post",
   "context": {},
   "title": ""
-}' https://demo2.openi-ict.eu:443/v.04/Status/?cbs=['twitter']&message="my dummy post"&user="dev"&text="my dummy post"`
+}' https://demo2.openi-ict.eu:443/v.04/Status/?cbs=['twitter']&message="my dummy post"&user="dev"&text="my dummy post"
+`
