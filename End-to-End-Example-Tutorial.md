@@ -29,6 +29,9 @@ First one visits the socialapp tab, chooses to create a new application and then
 4. He then fills the **token secret** field with the “oauth_token_secret” (OAuth1) or refresh token (OAuth2).
 5. He finally can choose to add an expiration date.
 
+## Adding Permissions
+
+First the user should ask specific permissions for the objects he would like to authorise at the [permissions panel on the cloudlet](https://demo2.openi-ict.eu/admin/permissions/).
 
 
 ## Swagger Interface for Interacting with CBS and Objects
@@ -38,4 +41,3 @@ All Object calls have an Authorization field as shown in the screenshot.
 ![Swagger Interface for Interacting with an Object](http://s13.postimg.org/74gs7eg0n/Screen_Shot_2015_05_12_at_3_03_16_PM.png)
 
 You can generate on of the Authorization tokens from the corresponding [Swagger Interface ](https://demo2.openi-ict.eu/api-docs/?auth=true#%21/auth/getAuthToken) or through the [administration panel of the cloudlet](https://demo2.openi-ict.eu/admin/permissions/).
-
