@@ -46,9 +46,36 @@ First one visits the socialapp tab, chooses to create a new application and then
 
 [Social Application Swagger interface](https://demo2.openi-ict.eu/api-docs/?api_framework=true#!/Socialapp)
 
+**Post Body**
+
+`{
+  "secret": "mysecret",
+  "name": "mydummyfbapp",
+  "client_id": "myid",
+  "provider": "facebook"
+}
+`
+
+**Response**
+
+`{"client_id": "myid", "key": "", "name": "mydummyfbapp", "provider": "facebook", "resource_uri": "/v.04/Socialapp/1/", "secret": "mysecret"}
+`
+
 [Social Token Swagger interface](https://demo2.openi-ict.eu/api-docs/?api_framework=true#!/SocialToken)
 
 [Social Account Swagger interface](https://demo2.openi-ict.eu/api-docs/?api_framework=true#!/SocialAccount)
+
+### Retrieve all social APPs
+
+[Get all registered CBS](https://demo2.openi-ict.eu/api-docs/?api_framework=true#!/Socialapp/socialappList)
+
+### Retrieve all social Tokens
+
+[Get all registered Tokens](https://demo2.openi-ict.eu/api-docs/?api_framework=true#!/SocialToken/socialtokenList)
+
+### Retrieve all registered Users
+
+[Get the list of registered users](https://demo2.openi-ict.eu/api-docs/?api_framework=true#!/SocialAccount/socialaccountList)
 
 ## Directly through the API
 
@@ -66,4 +93,3 @@ First one visits the socialapp tab, chooses to create a new application and then
 [Social Token API Schema](https://demo2.openi-ict.eu/v.04/SocialToken/schema)
 
 [Social Account API Schema](https://demo2.openi-ict.eu/v.04/SocialAccount//schema)
-
