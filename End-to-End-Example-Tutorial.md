@@ -33,6 +33,7 @@ First one visits the socialapp tab, chooses to create a new application and then
 ***
 ## Adding Permissions
 First the user should ask specific permissions for the objects he would like to authorise at the [permissions panel on the cloudlet](https://demo2.openi-ict.eu/admin/permissions/).
+For more information have a look at [Permission Builder Tutorial](https://github.com/OPENi-ict/admin-dashboard/wiki/Permission-Builder)
 
 ***
 ## Swagger Interface for Interacting with CBS and Objects
